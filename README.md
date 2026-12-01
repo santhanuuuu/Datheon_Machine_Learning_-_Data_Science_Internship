@@ -235,7 +235,7 @@ Both models produced matching predictions for these examples.
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone <https://github.com/santhanuuuu/Datheon_Machine_Learning_-_Data_Science_Internship.git>
 ```
 
 ### Step 2: Navigate to the Project Directory
