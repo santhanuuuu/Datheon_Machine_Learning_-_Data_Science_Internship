@@ -1,0 +1,3 @@
+Model,Best Alpha,Best CV RMSE
+Tuned Ridge Regression,1,66935.04209244336
+Tuned Lasso Regression,1,66936.18224643059
